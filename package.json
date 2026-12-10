@@ -1,13 +1,11 @@
 {
   "name": "cyber-threat-landscape-brief",
   "version": "1.0.0",
-  "description": "Two-page Cyber Threat Landscape Brief and one-page awareness poster for students and small businesses.",
-  "main": "server.js",
+  "private": true,
+  "description": "Cybersecurity awareness brief and poster for students and small businesses",
   "scripts": {
     "build": "node scripts/check.js",
-    "start": "node server.js",
-    "test": "node scripts/check.js"
+    "start": "node server.js"
   },
-  "engines": { "node": ">=18" },
-  "license": "MIT"
+  "engines": { "node": ">=18" }
 }

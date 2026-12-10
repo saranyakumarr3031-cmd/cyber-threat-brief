@@ -1,29 +1,35 @@
 # Cyber Threat Landscape Brief
 
-A plain-language, two-page cyber threat brief and a one-page awareness poster (**STAY SAFE ONLINE**) for students and small businesses.
+A responsive, two-page cyber threat brief and one-page cybersecurity awareness poster for students and small businesses.
 
-## Contents
-- `public/index.html` - Two-page brief. Page 1: introduction and five threats. Page 2: protection methods, recommendations, references.
-- `public/poster.html` - One-page awareness poster.
-- `public/styles.css` - Shared responsive and print styles.
-- `server.js` - Zero-dependency Node static server.
-- `scripts/check.js` - Build/test check (files and local links).
-- `render.yaml` - Render configuration.
+## Project files
+- `public/index.html` — two-page brief with five common threats, protection methods, India reporting details and references.
+- `public/poster.html` — cybersecurity awareness poster.
+- `public/styles.css` — responsive dark-tech visual design and A4 print styles.
+- `server.js` — lightweight Node.js web server (no third-party dependencies).
+- `scripts/check.js` — basic build validation.
+- `render.yaml` — Render deployment configuration.
 
 ## Run locally
-```
+Requires Node.js 18 or newer.
+
+```bash
 npm install
 npm run build
 npm start
 ```
-Open http://localhost:3000 (brief) and http://localhost:3000/poster (poster).
-To get the printed 2-page brief or 1-page poster, use the browser's Print > Save as PDF (A4).
+
+Open `http://localhost:3000` for the brief and `http://localhost:3000/poster` for the poster.
 
 ## Deploy on Render
-1. Push this repo to GitHub.
-2. In Render, choose **New > Web Service** and connect the repo (or use **Blueprint** with `render.yaml`).
-3. Build command: `npm install && npm run build`. Start command: `npm start`.
-4. No environment variables are required (Render sets `PORT` automatically).
+1. Push the complete project folder to a GitHub repository.
+2. In Render, select **New + → Blueprint** and connect that repository. Render reads `render.yaml` automatically.
+3. Confirm the service settings and deploy. The site uses Render's `PORT` automatically.
+
+You can also create a **Web Service** manually with build command `npm install && npm run build` and start command `npm start`.
+
+## India cybercrime reporting
+Call **1930** immediately for financial cyber fraud, and report at https://cybercrime.gov.in.
 
 ## Sources
-CISA, FBI IC3, ENISA and Verizon DBIR. Full links are on page 2 of the brief. Statistics are quoted from those reports for the years stated.
+The brief includes links to reports and advisories from FBI IC3, Verizon DBIR, CISA, ENISA, the US Department of Justice, US FTC, UK ICO, New York DFS, NPR and the Government of India. See the references on page 2.
