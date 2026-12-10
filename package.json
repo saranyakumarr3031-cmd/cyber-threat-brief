@@ -1,11 +1,1 @@
-{
-  "name": "cyber-threat-landscape-brief",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Cybersecurity awareness brief and poster for students and small businesses",
-  "scripts": {
-    "build": "node scripts/check.js",
-    "start": "node server.js"
-  },
-  "engines": { "node": ">=18" }
-}
+{"name":"cyberguard-awareness-hub","version":"2.0.0","private":true,"description":"10-page interactive cyber threat awareness website","scripts":{"build":"node scripts/check.js","start":"node server.js"},"engines":{"node":">=18"}}
